@@ -1,9 +1,9 @@
-<?php 
-include('class.php');
-
+<?php
+require  'class.php';
 
 class exoticAnimals extends Animals{
-    function 
+
+
 
 
 }
