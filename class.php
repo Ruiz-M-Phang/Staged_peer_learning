@@ -7,6 +7,8 @@ class Animals{
     private $weight;
     private $sound;
     private $color;
+    private $height;
+    private $width;
 
 
     public function __construct($name, $type, $age, $weight, $height, $width, $sound, $color){
