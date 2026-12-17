@@ -8,12 +8,14 @@ include_once "class.php";
 
 class HouseholdAnimals extends Animals
 {
-    public function __contruct(string $name, string $type, int $age, float $weight)
+    public function __contruct(string $name, string $type, int $age, float $weight, string $sound, string $color)
     {
         $this->name = $name;
         $this->type = $type;
         $this->age = $age;
         $this->weight = $weight;
+        $this->sound = $sound;
+        $this->color = $color;
     }
 }
 
