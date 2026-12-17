@@ -1,13 +1,18 @@
 <?php 
 
-include_once('exoticAnimals.php');
-include_once('householdAnimals.php');
-
 class Animals{
     private $name; 
     private $type;
     private $age;
     private $weight;
 
+
+    public function __construct($name, $type, $age, $weight){
+        $this->name = $name;
+        $this->type = $type;
+        $this->age = $age;
+        $this->weight = $weight;
+    }
     
 }
+
