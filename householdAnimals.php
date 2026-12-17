@@ -7,6 +7,8 @@
 
 class HouseholdAnimals extends Animals
 {
+    public float $weight;
+
     public function __contruct(string $name, string $type, int $age, float $weight, string $sound, string $color)
     {
         $this->name = $name;
@@ -15,6 +17,8 @@ class HouseholdAnimals extends Animals
         $this->weight = $weight;
         $this->sound = $sound;
         $this->color = $color;
+        $this->$region = $region;
+        $this->$ = $;
     }
 }
 
