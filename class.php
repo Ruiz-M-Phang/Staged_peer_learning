@@ -9,13 +9,15 @@ class Animals{
     private $color;
 
 
-    public function __construct($name, $type, $age, $weight, $sound, $color){
+    public function __construct($name, $type, $age, $weight, $height, $width, $sound, $color){
         $this->name = $name;
         $this->type = $type;
         $this->age = $age;
         $this->weight = $weight;
         $this->sound = $sound;
         $this->color = $color;
+        $this->height = $height;
+        $this->width = $width;
     }
     
 }
